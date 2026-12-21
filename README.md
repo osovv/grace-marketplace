@@ -1,8 +1,10 @@
 # GRACE Marketplace and CLI
 
-**GRACE** means **Graph-RAG Anchored Code Engineering**: a contract-first AI engineering methodology built around semantic markup, `.grace` XML artifacts, knowledge-graph navigation, assertions, scopes, and log-driven verification.
+[Vladimir Ivanov](https://t.me/turboplanner) created the original **GRACE** (Graph-RAG Anchored Code Engineering) methodology. He writes about it on [AI Projects](https://t.me/turboproject).
 
-This repository ships the GRACE skills plus the optional `grace` CLI. It is a packaging and distribution repository, not an end-user application.
+This repository is my independent implementation of GRACE. It ships agent skills and an optional `grace` CLI for working with semantic markup, `.grace` XML artifacts, knowledge graphs, and log-driven verification.
+
+**Project status:** I'm winding down development of this implementation. My current work on agentic software engineering continues in [VV Skills](https://github.com/osovv/vv-skills) and [vv-opencode](https://github.com/osovv/vv-opencode).
 
 Current packaged version: `4.2.1`
 
