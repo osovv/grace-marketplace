@@ -1,10 +1,14 @@
 # GRACE Marketplace and CLI
 
+> [!IMPORTANT]
+> **Project status:** I'm winding down development of this implementation.
+> My current work on agentic software engineering continues in
+> [VV Skills](https://github.com/osovv/vv-skills) and
+> [vv-opencode](https://github.com/osovv/vv-opencode).
+
 [Vladimir Ivanov](https://t.me/turboplanner) created the original **GRACE** (Graph-RAG Anchored Code Engineering) methodology. He writes about it on [AI Projects](https://t.me/turboproject).
 
 This repository is my independent implementation of GRACE. It ships agent skills and an optional `grace` CLI for working with semantic markup, `.grace` XML artifacts, knowledge graphs, and log-driven verification.
-
-**Project status:** I'm winding down development of this implementation. My current work on agentic software engineering continues in [VV Skills](https://github.com/osovv/vv-skills) and [vv-opencode](https://github.com/osovv/vv-opencode).
 
 Current packaged version: `4.2.1`
 
