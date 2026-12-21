@@ -1,6 +1,6 @@
 # GRACE Marketplace and CLI
 
-[Vladimir Ivanov](https://t.me/turboplanner) created the original **GRACE** (Graph-RAG Anchored Code Engineering) methodology. He writes about it on [TurboProject](https://t.me/turboproject).
+[Vladimir Ivanov](https://t.me/turboplanner) created the original **GRACE** (Graph-RAG Anchored Code Engineering) methodology. He writes about it on [AI Projects](https://t.me/turboproject).
 
 This repository is my independent implementation of GRACE. It ships agent skills and an optional `grace` CLI for working with semantic markup, `.grace` XML artifacts, knowledge graphs, and log-driven verification.
 
