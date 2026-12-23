@@ -16,11 +16,11 @@ I haven't taken Vladimir's course and don't have access to his implementation. W
 
 ## What I changed and why
 
-That spring, I wrote a CLI and a linter. I wanted to run one command to find discrepancies between the markup in the source files and the project description. If an agent writes a plan that references a module that doesn't exist, why do I need another agent to catch it?
+That spring, I wrote a CLI and a linter. I wanted to check automatically whether the knowledge graph, the documentation, and the semantic markup in the source files agreed with each other.
 
 By summer, I was rethinking how I organized the work itself.
 
-For instance, I had one `development-plan.xml` for the whole project. That worked fine as long as I was building one feature at a time. Once I started designing three to five features in parallel, I needed just as many independent plans. And I'd been trying to use that one file to describe both what I wanted and how the agent should build it.
+For instance, I had one `development-plan.xml` for the whole project. That worked fine as long as I was building one feature at a time. Once I started designing three to five features in parallel, I needed just as many independent plans.
 
 By then, I already had separate `vv-spec` and `vv-plan` skills in `vv-opencode`. I brought that distinction to GRACE Marketplace 4:
 
@@ -35,23 +35,25 @@ Say I've approved three specs. We've shipped one feature, changed our minds abou
 
 That's why in version 4 I separated the description of the project's current state from the specs and plans. While we're discussing a change, we leave the graph alone. Once we accept the change, we update the graph to reflect what we actually built. The spec and plan can go in the archive.
 
-If I want to remember why we made a particular decision, I'll happily dig through the archive. To find out how the product works today, I'll start with the product itself, the code, and the tests.
-
 ## Why I'm winding down development
 
-I really liked being able to check programmatically whether an agent had done what we'd agreed on. I put a lot of work into formalizing those agreements and writing checks for them.
+The longer I used GRACE, the more it bothered me how many turns agents spent maintaining GRACE itself.
 
-But more and more often, I'd watch an agent spend turns maintaining GRACE itself. Even for a small change, it had to figure out what to update in the markup, the graph, and the docs, then make sure they all agreed.
+In December, I asked an agent to go through the OpenCode session history I still had. In vv-opencode, for example, 909 of 8,721 successful calls to file editing and writing tools (10.4%) touched only files in `.grace`. That figure doesn't include edits to the semantic markup in the source files themselves.
 
-Models improved a lot in the ten months I spent on this project. By December, they could find their way around an unfamiliar project pretty well without my markup or graph. I think they need a lot less scaffolding now. What matters more is giving them the right guidance.
+I could keep working on the CLI, automate graph updates, or rethink the markup requirements. I still have plenty of ideas for improving all of this.
 
-I now consider my implementation of GRACE badly outdated. In December, I removed it from two projects I actively work on.
+But models improved a lot in the ten months I spent on this project. For quite a while now, I've seen them do just fine on their own at many of the tasks I built this infrastructure to help them with.
+
+I see less and less reason to keep investing in it.
+
+I think today's models need a lot less scaffolding. What matters more is giving them the right guidance.
 
 ## What I'm keeping
 
 I still want an agent to find its way around a project quickly. These days, if it keeps failing to find the right module, I'm much more interested in why that module is so hard to find and what I can change in the project itself.
 
-That's much of what I work on in [VV Skills](https://github.com/osovv/vv-skills). I review the first implementations closely because agents will copy them later. I try to make sure an agent can check its own work. And when it keeps making the same mistake, I look for what in the project is steering it toward that decision.
+I'm now developing [VV Skills](https://github.com/osovv/vv-skills). One of the main ideas is to use what agents learn while working in a repository to improve the repository itself. Agents review their own session histories, spot recurring problems, make the codebase easier to navigate, and add missing tools and automated checks.
 
 Ideally, with each session, the project should need my custom skills a little less.
 
