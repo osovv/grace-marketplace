@@ -2,7 +2,7 @@
 
 English | [Русский](RETROSPECTIVE.ru.md)
 
-In August, I wrote about GRACE Marketplace 4 and pointed readers to [vv-opencode](https://github.com/osovv/vv-opencode/tree/d1d6d615459c285193c8900b9b2ccd83028b70a4/.grace) to see how I used it myself. I ended the post with "If you haven't tried it yet, now's the time!"
+In August, I wrote about GRACE Marketplace 4 [on my Telegram channel](https://t.me/achendemerov/28) and pointed readers to [vv-opencode](https://github.com/osovv/vv-opencode/tree/d1d6d615459c285193c8900b9b2ccd83028b70a4/.grace) to see how I used it myself. I ended the post with "If you haven't tried it yet, now's the time!"
 
 In December, I [ripped GRACE out of vv-opencode](https://github.com/osovv/vv-opencode/pull/118). Now I'm winding down active development of GRACE Marketplace itself.
 

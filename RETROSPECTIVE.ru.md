@@ -2,7 +2,7 @@
 
 [English](RETROSPECTIVE.md) | Русский
 
-В августе я рассказывал про четвёртую версию GRACE Marketplace и предлагал посмотреть, как я сам использую её в [vv-opencode](https://github.com/osovv/vv-opencode/tree/d1d6d615459c285193c8900b9b2ccd83028b70a4/.grace). Пост заканчивался словами "Если ещё не пробовали - сейчас самое время!"
+В августе я [рассказывал у себя в Telegram](https://t.me/achendemerov/28) про четвёртую версию GRACE Marketplace и предлагал посмотреть, как я сам использую её в [vv-opencode](https://github.com/osovv/vv-opencode/tree/d1d6d615459c285193c8900b9b2ccd83028b70a4/.grace). Пост заканчивался словами "Если ещё не пробовали - сейчас самое время!"
 
 В декабре я [выпилил GRACE из vv-opencode](https://github.com/osovv/vv-opencode/pull/118). А теперь сворачиваю активную разработку самого GRACE Marketplace.
 
