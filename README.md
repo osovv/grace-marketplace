@@ -5,6 +5,8 @@
 > My current work on agentic software engineering continues in
 > [VV Skills](https://github.com/osovv/vv-skills) and
 > [vv-opencode](https://github.com/osovv/vv-opencode).
+>
+> Read the project retrospective: [English](RETROSPECTIVE.md) | [Русский](RETROSPECTIVE.ru.md).
 
 [Vladimir Ivanov](https://t.me/turboplanner) created the original **GRACE** (Graph-RAG Anchored Code Engineering) methodology. He writes about it on [AI Projects](https://t.me/turboproject).
 
